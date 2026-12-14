@@ -66,8 +66,8 @@ The [`exercises/`](exercises) folder keeps the nine original training exercises.
 carried its own copy of the same scoring classes. Turning them into this package meant:
 
 - **one implementation** of every score instead of nine copies, with input validation and NaN handling;
-- **a bug fix**: the course module computed $b/(b+d)$ (false alarm *rate*, POFD) under the name
-  "FAR" (false alarm *ratio*, $b/(a+b)$). Both are now separate and tested;
+- **a bug fix**: the course module computed `b / (b + d)` (false alarm *rate*, POFD) under the name
+  "FAR" (false alarm *ratio*, `b / (a + b)`). Both are now separate and tested;
 - **baselines** (persistence, climatology) and skill scores, so results are stated as value added;
 - **15 tests**, 92 % coverage, linting and CI on every push;
 - figures written to files instead of interactive windows, so reports can run unattended.
