@@ -4,10 +4,10 @@ The original exercises I worked through during my internship at AEMET's Alicante
 observatory, kept as written. Each folder has the exercise script, its supporting module and
 the figures it produced.
 
-The course ran on ECMWF GRIB forecasts and SYNOP observations that cannot be redistributed,
-so these standalone versions **generate synthetic data** with known properties (for example a
-fixed warm bias plus noise) to exercise each score. They teach the methods; they are not
-results about any real model.
+During the course the exercises ran on real ECMWF GRIB forecasts and SYNOP observations,
+which is where I found the warm bias in airport temperature forecasts. Those files cannot be
+redistributed, so these standalone versions **generate synthetic data** with similar
+properties to exercise each score; the numbers they print are not results about a real model.
 
 The scoring code repeated in every module (the `Score`, `CategoricosBinarios` and `Grafico`
 classes) was later consolidated, corrected and tested in the [`fcverif`](../src/fcverif)

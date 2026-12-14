@@ -6,7 +6,9 @@
 
 A tested Python package to measure how good a forecast is against observations, and
 whether it is worth using at all. It grew out of the forecast-verification training I did
-during my data analysis internship at **AEMET** (Spanish State Meteorological Agency, 2026).
+during my data analysis internship at **AEMET** (Spanish State Meteorological Agency, 2026),
+where, verifying ECMWF forecasts against real SYNOP observations, I found a systematic warm
+bias in airport temperature forecasts.
 
 ## Why it matters
 
@@ -72,8 +74,8 @@ carried its own copy of the same scoring classes. Turning them into this package
 
 ## Data
 
-The course used ECMWF forecasts (GRIB) and SYNOP observations that cannot be redistributed.
-The sample file `data/sample/verif_08002_ifs.csv` is a **synthetic** precipitation series with
+During the course I worked with real ECMWF forecasts (GRIB) and SYNOP observations; those
+files cannot be redistributed, so they are not in this repository. The sample file `data/sample/verif_08002_ifs.csv` is a **synthetic** precipitation series with
 realistic properties (about 79 % dry days, occasional heavy rain) produced by the course's
 standalone exercise code. It demonstrates the toolkit; it is not a result about the real IFS
 model. To verify a real model, pass any CSV with date, forecast and observation columns.
